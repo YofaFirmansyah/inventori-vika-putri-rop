@@ -1,0 +1,219 @@
+/* Override Main Sidebar & Brand Link Backgrounds */
+.main-sidebar, .brand-link {
+    background-color: #542d53 !important;
+    color: #ffffff !important;
+}
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link.active {
+    background-color: #f1a1e3 !important;
+    color: #412a3f !important;
+    font-weight: bold;
+}
+.nav-sidebar .nav-treeview {
+    background-color: #412a3f !important;
+}
+
+/* Primary Action Buttons and Badges */
+.btn-primary {
+    background-color: #542d53 !important;
+    border-color: #542d53 !important;
+    color: #ffffff !important;
+}
+.btn-primary:hover {
+    background-color: #412a3f !important;
+    border-color: #412a3f !important;
+}
+.badge-purple-accent {
+    background-color: #f1a1e3 !important;
+    color: #412a3f !important;
+    font-weight: 600;
+}
+
+/* DataTables & Card Header Styling */
+.card-header-theme {
+    background-color: #542d53 !important;
+    color: #ffffff !important;
+}
+table.dataTable thead th {
+    background-color: #837181 !important;
+    color: #ffffff !important;
+    border-bottom: 2px solid #542d53 !important;
+}
+
+/* Navbar overrides for clean look with purple icons */
+.navbar-white.navbar-light .navbar-nav .nav-link {
+    color: #542d53 !important;
+}
+.navbar-white.navbar-light .navbar-nav .nav-link:hover {
+    color: #f1a1e3 !important;
+}
+
+/* Apply to all main page backgrounds globally */
+.content-wrapper {
+    background-color: #fcebf3 !important; /* Soft Pastel Pink Background globally */
+}
+
+/* Apply to all main view headings globally */
+.content-header h1, .content-header h2 {
+    color: #6a1b51 !important; /* Deep Maroon/Purple Title */
+    font-weight: 700;
+}
+
+/* Form Headers Customization (Override AdminLTE default colored cards) */
+.card-primary:not(.card-outline) > .card-header,
+.card-success:not(.card-outline) > .card-header,
+.card-danger:not(.card-outline) > .card-header,
+.card-warning:not(.card-outline) > .card-header,
+.card-info:not(.card-outline) > .card-header,
+.card-header.bg-primary,
+.card-header.bg-success,
+.card-header.bg-danger,
+.card-header.bg-info,
+.card-header.bg-warning,
+.modal-header.bg-primary,
+.modal-header.bg-success,
+.modal-header.bg-danger,
+.modal-header.bg-warning,
+.modal-header.bg-info {
+    background-color: #542d53 !important; /* Deep Purple */
+    color: #ffffff !important;
+}
+
+.modal-header {
+    border-bottom: 2px solid #f1a1e3;
+}
+
+.card-primary.card-outline,
+.card-success.card-outline,
+.card-danger.card-outline,
+.card-warning.card-outline,
+.card-info.card-outline {
+    border-top-color: #542d53 !important;
+}
+
+/* Card Header Subtlety */
+.card-header {
+    background-color: #faf8fa !important;
+    border-bottom: 1px solid #e1dae1 !important;
+}
+
+/* Ensure all links and text that might use primary color use our deep purple */
+a {
+    color: #542d53;
+}
+a:hover {
+    color: #412a3f;
+}
+.text-primary {
+    color: #542d53 !important;
+}
+
+/* Ensure the card wrappers containing the tables look clean */
+.card {
+    background-color: #ffffff !important; 
+    border-radius: 8px;
+}
+
+/* Global Alternate row colors inside all DataTables using light pink tints */
+table.dataTable tbody tr:nth-child(odd), 
+table.table-striped tbody tr:nth-child(odd) {
+    background-color: #fff0f5 !important; /* Very Light Pink/Lavender Blush for Odd Rows */
+}
+
+table.dataTable tbody tr:nth-child(even), 
+table.table-striped tbody tr:nth-child(even) {
+    background-color: #ffffff !important; /* Clean White for Even Rows */
+}
+
+/* Global Hover effect when mouse highlights any table row */
+table.dataTable tbody tr:hover, 
+table.table tbody tr:hover {
+    background-color: #f7d6e0 !important; /* Soft Pink highlight on hover */
+}
+
+/* --- DARK MODE COMPATIBILITY --- */
+body.dark-mode .content-wrapper {
+    background-color: #343a40 !important; /* AdminLTE dark mode bg */
+}
+body.dark-mode .content-header h1, 
+body.dark-mode .content-header h2 {
+    color: #f1a1e3 !important; /* Soft pink for headings in dark mode */
+}
+body.dark-mode .card {
+    background-color: #412a3f !important; /* Muted dark purple for cards */
+    color: #ffffff;
+}
+body.dark-mode .card-header {
+    background-color: #2c1e2a !important; /* Darker purple for card header */
+    border-bottom: 1px solid #542d53 !important;
+}
+
+body.dark-mode .card-primary:not(.card-outline) > .card-header,
+body.dark-mode .card-success:not(.card-outline) > .card-header,
+body.dark-mode .card-danger:not(.card-outline) > .card-header,
+body.dark-mode .card-warning:not(.card-outline) > .card-header,
+body.dark-mode .card-info:not(.card-outline) > .card-header,
+body.dark-mode .card-header.bg-primary,
+body.dark-mode .card-header.bg-success,
+body.dark-mode .card-header.bg-danger,
+body.dark-mode .card-header.bg-info,
+body.dark-mode .card-header.bg-warning,
+body.dark-mode .modal-header.bg-primary,
+body.dark-mode .modal-header.bg-success,
+body.dark-mode .modal-header.bg-danger,
+body.dark-mode .modal-header.bg-warning,
+body.dark-mode .modal-header.bg-info {
+    background-color: #2c1e2a !important; /* Darker purple for card header in dark mode */
+    color: #f1a1e3 !important;
+    border-bottom: 1px solid #542d53 !important;
+}
+
+body.dark-mode .card-primary.card-outline,
+body.dark-mode .card-success.card-outline,
+body.dark-mode .card-danger.card-outline,
+body.dark-mode .card-warning.card-outline,
+body.dark-mode .card-info.card-outline {
+    border-top-color: #f1a1e3 !important;
+}
+body.dark-mode a {
+    color: #f1a1e3;
+}
+body.dark-mode a:hover {
+    color: #ffffff;
+}
+body.dark-mode .text-primary {
+    color: #f1a1e3 !important;
+}
+body.dark-mode .navbar-dark .navbar-nav .nav-link {
+    color: #ffffff !important;
+}
+body.dark-mode .navbar-dark .navbar-nav .nav-link:hover {
+    color: #f1a1e3 !important;
+}
+body.dark-mode table.dataTable thead th {
+    background-color: #2c1e2a !important;
+    border-bottom: 2px solid #f1a1e3 !important;
+}
+body.dark-mode table.dataTable tbody tr:nth-child(odd), 
+body.dark-mode table.table-striped tbody tr:nth-child(odd) {
+    background-color: #412a3f !important; /* Match card bg */
+    color: #fff !important;
+}
+body.dark-mode table.dataTable tbody tr:nth-child(even), 
+body.dark-mode table.table-striped tbody tr:nth-child(even) {
+    background-color: #382436 !important; /* Slightly darker for striping */
+    color: #fff !important;
+}
+body.dark-mode table.dataTable tbody tr:hover,
+body.dark-mode table.table tbody tr:hover {
+    background-color: #542d53 !important; /* Deep purple on hover */
+}
+body.dark-mode .btn-primary {
+    background-color: #f1a1e3 !important;
+    border-color: #f1a1e3 !important;
+    color: #412a3f !important;
+}
+body.dark-mode .btn-primary:hover {
+    background-color: #f7bde9 !important;
+    border-color: #f7bde9 !important;
+    color: #412a3f !important;
+}
